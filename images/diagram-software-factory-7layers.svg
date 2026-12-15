@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="880" viewBox="0 0 1280 880" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, sans-serif">
+  <rect width="1280" height="880" fill="#FFFFFF"/>
+
+  <text x="80" y="76" font-size="38" font-weight="bold" fill="#1F2933">信頼を置く7つの層</text>
+  <text x="80" y="118" font-size="24" fill="#52606D">下から順に積む。上の層ほど、判断が入る</text>
+
+  <!-- 確率論の層 -->
+  <rect x="80" y="160" width="780" height="80" rx="8" fill="#D9822B"/>
+  <text x="112" y="210" font-size="28" fill="#FFFFFF" font-weight="bold">7</text>
+  <text x="152" y="209" font-size="25" fill="#FFFFFF">エージェントと人間の判断（AGENTS.md・skills・rules）</text>
+
+  <!-- 決定論の層 -->
+  <rect x="80" y="252" width="780" height="80" rx="8" fill="#34506F"/>
+  <text x="112" y="302" font-size="28" fill="#FFFFFF" font-weight="bold">6</text>
+  <text x="152" y="302" font-size="27" fill="#FFFFFF">フィードバックループ（テスト失敗・本番エラー・CVE）</text>
+
+  <rect x="80" y="344" width="780" height="80" rx="8" fill="#34506F"/>
+  <text x="112" y="394" font-size="28" fill="#FFFFFF" font-weight="bold">5</text>
+  <text x="152" y="394" font-size="27" fill="#FFFFFF">ランタイム検証</text>
+
+  <rect x="80" y="436" width="780" height="80" rx="8" fill="#34506F"/>
+  <text x="112" y="486" font-size="28" fill="#FFFFFF" font-weight="bold">4</text>
+  <text x="152" y="486" font-size="27" fill="#FFFFFF">形式手法</text>
+
+  <rect x="80" y="528" width="780" height="80" rx="8" fill="#34506F"/>
+  <text x="112" y="578" font-size="28" fill="#FFFFFF" font-weight="bold">3</text>
+  <text x="152" y="578" font-size="27" fill="#FFFFFF">テスト（ユニット・ミューテーション・E2E）</text>
+
+  <rect x="80" y="620" width="780" height="80" rx="8" fill="#34506F"/>
+  <text x="112" y="670" font-size="28" fill="#FFFFFF" font-weight="bold">2</text>
+  <text x="152" y="670" font-size="27" fill="#FFFFFF">lint・静的解析</text>
+
+  <rect x="80" y="712" width="780" height="80" rx="8" fill="#34506F"/>
+  <text x="112" y="762" font-size="28" fill="#FFFFFF" font-weight="bold">1</text>
+  <text x="152" y="762" font-size="27" fill="#FFFFFF">言語の仕様（型・モジュール）</text>
+
+  <!-- 右の括弧: 確率論 -->
+  <path d="M 885 164 L 905 164 L 905 236 L 885 236" fill="none" stroke="#D9822B" stroke-width="4"/>
+  <text x="930" y="194" font-size="30" font-weight="bold" fill="#D9822B">確率論</text>
+  <text x="930" y="228" font-size="22" fill="#52606D">AIの判断はモデルで変わる</text>
+
+  <!-- 右の括弧: 決定論 -->
+  <path d="M 885 256 L 905 256 L 905 788 L 885 788" fill="none" stroke="#34506F" stroke-width="4"/>
+  <text x="930" y="508" font-size="30" font-weight="bold" fill="#34506F">決定論</text>
+  <text x="930" y="542" font-size="22" fill="#52606D">モデルが変わっても</text>
+  <text x="930" y="572" font-size="22" fill="#52606D">再利用できる</text>
+
+  <text x="80" y="846" font-size="20" fill="#7B8794">Lauren Tan「All Code Is Slop (Except Mine)」をもとに筆者が組み直したもの</text>
+</svg>

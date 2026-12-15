@@ -51,6 +51,7 @@ CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1 → Agent Teams、それ以外 → 並行
 
 | 日付 | タイトル | URL | PV | スキ | 記録日 |
 |------|---------|-----|----|------|--------|
+| 2026-12-15 | ソフトウェアファクトリーは層で作る。月3,000PRの手前でやること | https://note.com/morodomi/n/ndea162fcb6e1 | - | - | - |
 | 2026-12-13 | laragear/webauthnからlaravel/passkeysへの移行手順。登録済みのパスキーも引き継ぐ | https://note.com/morodomi/n/nf5dd405a5cba | - | - | - |
 | 2026-10-05 | Claude Codeのpython書き戻しをhookで止めた。3万件のログで範囲を決めた | https://note.com/morodomi/n/n3c81dc2e9c94 | - | - | - |
 | 2026-09-04 | Playwrightのログインが壊れた。React化でidがuseIdになる罠 | draft | - | - | - |
